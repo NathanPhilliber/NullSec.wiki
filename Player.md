@@ -46,21 +46,28 @@ Return maximum fly speed of player.
 Set maximum fly speed of player to given double.
 
 ##void setFlyDec
-
+Set deceleration of player. Lower the number the longer it takes to stop. Use a double.
 
 ##double getFlyDec
+Get deceleration value of player
 
 ##double getShipLocX
+Return theoretical x of ship location
 
 ##double getShipLocY
+Return theoretical y of ship location
 
 ##double getHealth
+Return player health
 
 ##void setHealth
+Set health to given double. If you set above max health value the health will be max health, not over.
 
 ##void setMaxHealth
+Set maximum health of player. If you set it lower than current health, current health will automatically be adjusted to max health.
 
 ##double getMaxHealth
+Return maximum health player can have.
 
 ##DamageBar getDamageBar
-
+Return DamageBar object associated with player.
